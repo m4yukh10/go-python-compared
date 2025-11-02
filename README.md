@@ -43,8 +43,3 @@ print(f"Time: {time.perf_counter() - start:.6f}s")
 **Author:** [Mayukh Sen](https://github.com/m4yukh10)
 
 ```
-
----
-
-Would you like me to make it *even shorter* (like a 5-section quick README under 50 lines)?
-```
